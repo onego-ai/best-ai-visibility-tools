@@ -88,6 +88,7 @@ These test your website, not AI answers: whether AI crawlers are allowed in and 
 
 | Tool | What it does (vendor stated) | Free |
 |---|---|---|
+| [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Open-source Claude Code plugin that audits website crawlability and AI search readiness, including page structure and structured data. | Yes, requires Claude Code |
 | [Backlinko AI Agent Readiness Checker](https://backlinko.com/tools/ai-agent-readiness) | Checks how ready a site is for AI agents. | Yes |
 | [Knowatoa AI Search Console](https://knowatoa.com/features/ai-search-console) | Tests how more than 15 AI bots, including GPTBot and PerplexityBot, can access your website. | See site |
 | [ONEGO AI crawler checker](https://onego.ai/ai-crawler-checker) | Reads a site's robots.txt and llms.txt and reports which AI search and AI training crawlers may read it. | Yes |
